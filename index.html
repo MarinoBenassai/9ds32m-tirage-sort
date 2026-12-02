@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="index_files/landing.css" />
+    <script src="index_files/landing.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="page">
+      <fieldset>
+        <legend>Qui êtes-vous ?</legend>
+
+        <div>
+          <input type="radio" id="Laura" name="personne" value="Laura" />
+          <label for="Laura">Laura</label>
+        </div>
+
+        <div>
+          <input type="radio" id="Marino" name="personne" value="Marino" />
+          <label for="Marino">Marino</label>
+        </div>
+
+        <div>
+          <input type="radio" id="Beatrice" name="personne" value="Beatrice" />
+          <label for="Beatrice">Beatrice</label>
+        </div>
+
+        <div>
+          <input
+            type="radio"
+            id="Lucien"
+            name="personne"
+            value="Lucien"
+            checked="checked"
+          />
+          <label for="Lucien">Lucien</label>
+        </div>
+      </fieldset>
+      <button class="inputButton" type="button" onclick="display()">
+        Cliquer ici
+      </button>
+      <input class="resultDisplayInput" type="text" id="resultDisplayInput" />
+    </div>
+  </body>
+</html>
